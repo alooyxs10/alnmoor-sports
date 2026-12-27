@@ -1,11 +1,11 @@
-/* فريق النمور الرياضي | ALNMOOR — service worker (PWA 1.1.3).
+/* فريق النمور الرياضي | ALNMOOR — service worker (PWA 1.1.4).
    Caches the app shell so it opens offline after the first visit.
    User data never passes through here: it lives in IndexedDB.
    Icons/logo are embedded base64 text in icons.js (the publishing
    bundle is text-only) and are served here as real PNG files. */
 importScripts('icons.js');
 
-var CACHE = 'alnmoor-pwa-v1.1.3';
+var CACHE = 'alnmoor-pwa-v1.1.4';
 var SHELL = [
   './',
   'index.html',
